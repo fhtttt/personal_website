@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-11-19
+updated: 2026-12-02
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -89,5 +89,10 @@ tags:
 - Guy Debord, *La Société du spectacle*
 - Edith Wharton, *The House of Mirth*
 - F. Scott Fitzgerald, *The Great Gatsby*
+- Raymond Williams, *Culture and Society, 1780-1950*
+- M. H. Abrams, *The Mirror and the Lamp: Romantic Theory and the Critical Tradition*
+- W. G. Sebald, *Die Ringe des Saturn*
+- Joseph Conrad, *Heart of Darkness*
+- Cormac McCarthy, *Blood Meridian*
 
 
