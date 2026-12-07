@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-02
+updated: 2026-12-07
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -94,5 +94,6 @@ tags:
 - W. G. Sebald, *Die Ringe des Saturn*
 - Joseph Conrad, *Heart of Darkness*
 - Cormac McCarthy, *Blood Meridian*
+- Max Weber, *Wirtschaft und Gesellschaft*
 
 
