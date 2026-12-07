@@ -98,5 +98,6 @@ tags:
 - James C. Scott, *The Art of Not Being Governed: An Anarchist History of Upland Southeast Asia*
 - Walter Benjamin, *Über den Begriff der Geschichte*
 - Hannah Arendt, *On Revolution*
+- Marshall Berman, *All That Is Solid Melts into Air: The Experience of Modernity*
 
 
