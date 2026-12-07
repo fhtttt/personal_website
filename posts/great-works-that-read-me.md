@@ -99,5 +99,7 @@ tags:
 - Walter Benjamin, *Über den Begriff der Geschichte*
 - Hannah Arendt, *On Revolution*
 - Marshall Berman, *All That Is Solid Melts into Air: The Experience of Modernity*
+- 老舍《駱駝祥子》
+- Bertolt Brecht, *Mutter Courage und ihre Kinder*
 
 
