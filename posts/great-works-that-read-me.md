@@ -95,5 +95,6 @@ tags:
 - Joseph Conrad, *Heart of Darkness*
 - Cormac McCarthy, *Blood Meridian*
 - Max Weber, *Wirtschaft und Gesellschaft*
+- James C. Scott, *The Art of Not Being Governed: An Anarchist History of Upland Southeast Asia*
 
 
