@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-07
+updated: 2026-12-11
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -101,5 +101,7 @@ tags:
 - Marshall Berman, *All That Is Solid Melts into Air: The Experience of Modernity*
 - 老舍《駱駝祥子》
 - Bertolt Brecht, *Mutter Courage und ihre Kinder*
+- G. W. F. Hegel, *Wissenschaft der Logik*
+- Karl Marx, *Das Kapital. Kritik der politischen Ökonomie*
 
 
