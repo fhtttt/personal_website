@@ -44,6 +44,7 @@ tags:
 - 坂井泉水「Forever you」
 - Jimmy Van Heusen and Johnny Burke, “Like Someone in Love”
 - Carole King, “You’ve Got a Friend”
+- Don McLean, “Vincent”
 
 
 ## Papers
