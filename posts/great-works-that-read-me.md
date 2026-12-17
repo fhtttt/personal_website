@@ -18,7 +18,7 @@ tags:
 - 歐麗娟 | 美麗與哀愁—李商隱的無題
 - [Randy Pausch's Last Lecture: Achieving Your Childhood Dreams](https://youtu.be/ji5_MqicxSo)
 
-## Films and TV Series
+## Films, TV Series and Comics
 - 神女
 - 鋼の錬金術師 FULLMETAL ALCHEMIST
 - ONE PIECE
