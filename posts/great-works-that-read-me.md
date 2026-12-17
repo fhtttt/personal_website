@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-11
+updated: 2026-12-17
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -20,6 +20,9 @@ tags:
 
 ## Films and TV Series
 - 神女
+
+## Music and Dance
+- [Reel Around The Sun, Riverdance - Live from New York City, 1996](https://youtu.be/HHNZuj6U8jo)
 
 ## Poems, songs and letters
 - 王維《雜詩三首·其二》
