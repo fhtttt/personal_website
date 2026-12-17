@@ -42,6 +42,7 @@ tags:
 - 溫庭筠《菩薩蠻》十四首
 - 陶淵明《歸去來兮辭》
 - 坂井泉水「Forever you」
+- Jimmy Van Heusen and Johnny Burke, “Like Someone in Love”
 
 
 ## Papers
