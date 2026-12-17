@@ -119,5 +119,6 @@ tags:
 - Bertolt Brecht, *Mutter Courage und ihre Kinder*
 - G. W. F. Hegel, *Wissenschaft der Logik*
 - Karl Marx, *Das Kapital. Kritik der politischen Ökonomie*
+- 三島由紀夫『仮面の告白』
 
 
