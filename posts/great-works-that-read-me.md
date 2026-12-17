@@ -11,6 +11,7 @@ tags:
 ## Books, essays and articles
 - 曹雪芹《紅樓夢》
 - 王阿成《良娼》
+- 汪曾祺《受戒》
 
 
 ## Lectures
