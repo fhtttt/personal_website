@@ -8,7 +8,7 @@ tags:
   - recommendation
   - reading
 ---
-## Books
+## Books, essays and articles
 - 曹雪芹《紅樓夢》
 - 王阿成《良娼》
 
@@ -36,10 +36,6 @@ tags:
 - 王維《山中與裴迪秀才書》
 - 溫庭筠《菩薩蠻》十四首
 - 陶淵明《歸去來兮辭》
-
-
-## Blog posts, essays and articles
-
 
 
 ## Papers
