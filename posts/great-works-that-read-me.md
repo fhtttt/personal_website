@@ -45,6 +45,7 @@ tags:
 - Jimmy Van Heusen and Johnny Burke, “Like Someone in Love”
 - Carole King, “You’ve Got a Friend”
 - Don McLean, “Vincent”
+- Bart Howard, “Fly Me to the Moon”
 
 
 ## Papers
