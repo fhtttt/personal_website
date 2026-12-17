@@ -24,6 +24,7 @@ tags:
 - ONE PIECE
 - 武林外傳
 - 編輯部的故事
+- Love Letter
 
 ## Music and Dance
 - 南音《梅花操》
