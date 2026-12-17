@@ -22,6 +22,7 @@ tags:
 - 神女
 - 鋼の錬金術師 FULLMETAL ALCHEMIST
 - ONE PIECE
+- 武林外傳
 
 ## Music and Dance
 - 南音《梅花操》
