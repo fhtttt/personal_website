@@ -123,5 +123,6 @@ tags:
 - 賀桂梅《「新啟蒙」知識檔案：80年代中國文化研究》
 - 柄谷行人『日本近代文学の起源』
 - D. A. Miller, *The Novel and the Police*
+- Giorgio Agamben, *Che cos’è un dispositivo?*
 
 
