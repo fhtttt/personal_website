@@ -128,5 +128,6 @@ tags:
 - 張旭東《批判的文學史：現代性與形式自覺》
 - Fredric Jameson, *The Political Unconscious: Narrative as a Socially Symbolic Act*
 - Walter Benjamin, *Zum Bilde Prousts*
+- 魯迅《孤獨者》
 
 
