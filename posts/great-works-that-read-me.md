@@ -121,5 +121,6 @@ tags:
 - Karl Marx, *Das Kapital. Kritik der politischen Ökonomie*
 - 三島由紀夫『仮面の告白』
 - 賀桂梅《「新啟蒙」知識檔案：80年代中國文化研究》
+- 柄谷行人『日本近代文学の起源』
 
 
