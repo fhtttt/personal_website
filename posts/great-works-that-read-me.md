@@ -124,5 +124,6 @@ tags:
 - 柄谷行人『日本近代文学の起源』
 - D. A. Miller, *The Novel and the Police*
 - Giorgio Agamben, *Che cos’è un dispositivo?*
+- 張旭東《批判的文學史：現代性與形式自覺》
 
 
