@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-17
+updated: 2026-12-18
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -120,5 +120,6 @@ tags:
 - G. W. F. Hegel, *Wissenschaft der Logik*
 - Karl Marx, *Das Kapital. Kritik der politischen Ökonomie*
 - 三島由紀夫『仮面の告白』
+- 賀桂梅《「新啟蒙」知識檔案：80年代中國文化研究》
 
 
