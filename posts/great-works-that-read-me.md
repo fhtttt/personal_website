@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-18
+updated: 2026-12-19
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -35,6 +35,7 @@ tags:
 - Interstellar
 - 霸王別姬
 - 空の境界
+- Ladri di biciclette
 
 ## Music, dance, poems, songs and letters
 - 南音《梅花操》
