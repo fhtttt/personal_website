@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-19
+updated: 2026-12-21
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -130,5 +130,6 @@ tags:
 - Fredric Jameson, *The Political Unconscious: Narrative as a Socially Symbolic Act*
 - Walter Benjamin, *Zum Bilde Prousts*
 - 魯迅《孤獨者》
+- James Baldwin, “Sonny’s Blues”
 
 
