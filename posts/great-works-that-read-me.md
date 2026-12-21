@@ -131,5 +131,6 @@ tags:
 - Walter Benjamin, *Zum Bilde Prousts*
 - 魯迅《孤獨者》
 - James Baldwin, “Sonny’s Blues”
+- Frantz Fanon, *Les Damnés de la terre*
 
 
