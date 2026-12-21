@@ -132,5 +132,6 @@ tags:
 - 魯迅《孤獨者》
 - James Baldwin, “Sonny’s Blues”
 - Frantz Fanon, *Les Damnés de la terre*
+- Michel de Certeau, *L’Invention du quotidien*
 
 
