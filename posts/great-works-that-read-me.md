@@ -42,6 +42,7 @@ tags:
 - 臥虎藏龍
 - 千と千尋の神隠し
 - 新世紀エヴァンゲリオン
+- かぐや姫の物語
 
 ## Music, dance, poems, songs and letters
 - 南音《梅花操》
