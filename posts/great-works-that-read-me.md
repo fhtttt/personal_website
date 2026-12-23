@@ -39,6 +39,7 @@ tags:
 - Солярис
 - となりのトトロ
 - もののけ姫
+- 臥虎藏龍
 
 ## Music, dance, poems, songs and letters
 - 南音《梅花操》
