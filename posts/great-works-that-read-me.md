@@ -38,6 +38,7 @@ tags:
 - Ladri di biciclette
 - Солярис
 - となりのトトロ
+- もののけ姫
 
 ## Music, dance, poems, songs and letters
 - 南音《梅花操》
