@@ -136,5 +136,6 @@ tags:
 - James Baldwin, “Sonny’s Blues”
 - Frantz Fanon, *Les Damnés de la terre*
 - Michel de Certeau, *L’Invention du quotidien*
+- William Shakespeare, *Julius Caesar*
 
 
