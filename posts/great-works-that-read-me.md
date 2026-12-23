@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-21
+updated: 2026-12-23
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -54,6 +54,7 @@ tags:
 - Carole King, “You’ve Got a Friend”
 - Don McLean, “Vincent”
 - Bart Howard, “Fly Me to the Moon”
+- ایرج میرزا «قلب مادر»
 
 
 ## Papers
