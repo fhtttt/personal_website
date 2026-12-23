@@ -40,6 +40,7 @@ tags:
 - となりのトトロ
 - もののけ姫
 - 臥虎藏龍
+- 千と千尋の神隠し
 
 ## Music, dance, poems, songs and letters
 - 南音《梅花操》
