@@ -2,7 +2,7 @@
 title: Great Works That Read Me
 category: Others
 created: 2026-08-03
-updated: 2026-12-23
+updated: 2026-12-24
 summary: A running record of the books, lectures, films and TV series, poems, songs, essays and papers that read my life seriously.
 tags:
   - recommendation
@@ -62,6 +62,7 @@ tags:
 - Don McLean, “Vincent”
 - Bart Howard, “Fly Me to the Moon”
 - ایرج میرزا «قلب مادر»
+- غالب دهلوی «از انده نایافت قلق می‌کنم امشب»
 
 
 ## Papers
